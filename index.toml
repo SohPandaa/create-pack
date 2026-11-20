@@ -10265,8 +10265,8 @@ hash = "735622c7d6324d76352409c270d8068e3c2613411a8ceff56fab8625e4b3a484"
 metafile = true
 
 [[files]]
-file = "mods/dhleakfix-1.0.0.jar"
-hash = "aaebbd11a4675cd133089d3dfb363d733a842f8b10d8db54f964c3df1067743a"
+file = "mods/dhleakfix-1.1.0.jar"
+hash = "90d7ece7e130ab5f458203b9f5ec01e1e08a1b89064facc9eed944ada7405f0f"
 
 [[files]]
 file = "mods/diegesis.pw.toml"

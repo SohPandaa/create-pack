@@ -4,9 +4,9 @@ license = "MIT"
 
 [[mods]]
 modId = "dhleakfix"
-version = "1.0.0"
+version = "1.1.0"
 displayName = "Distant Horizons Connection Leak Fix"
-description = "Closes the SQLite connection Distant Horizons 3.3.x opens when its setup PRAGMA fails, which it otherwise leaks on every retry (native memory grows until the system runs out, e.g. inside Flashback replays)."
+description = "Distant Horizons 3.3.x fixes: closes the SQLite connection DH leaks when its setup PRAGMA fails, and pauses a database that keeps failing to open (one warning, retry every 60s) instead of retrying and logging stack traces several times a second, e.g. inside Flashback replays."
 
 [[dependencies.dhleakfix]]
 modId = "distanthorizons"
