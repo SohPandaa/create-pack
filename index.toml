@@ -823,6 +823,10 @@ file = "config/zfastnoise.mixin.properties"
 hash = "c524ebb3975ff345cd641dd8425bbaef688e7be44cb562603b777b980583ee49"
 
 [[files]]
+file = "kubejs/assets/farmersdelight/lang/en_us.json"
+hash = "463e2491486d17754870493c9004e7c1fec021537b26435452824d97f9c90a69"
+
+[[files]]
 file = "kubejs/data/beautify/loot_table/blocks/acacia_trellis.json"
 hash = "e38fea2eb435ab0ad85c39f98fa804bfadb622b382f6f7dd4621de7cac36c221"
 

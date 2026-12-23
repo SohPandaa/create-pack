@@ -1,0 +1,11 @@
+{
+  "farmersdelight.jei.cooking": "Cooking",
+  "farmersdelight.block.feast.use_container": "You need a %s to eat this.",
+  "farmersdelight.container.recipe_book.cookable": "Showing Cookable",
+  "farmersdelight.container.cooking_pot.served_on": "Served on: %s",
+  "farmersdelight.container.cooking_pot.heated": "Heated",
+  "farmersdelight.container.cooking_pot.not_heated": "Needs heat from below",
+  "farmersdelight.tooltip.cooking_pot.empty": "Empty",
+  "farmersdelight.tooltip.cooking_pot.single_serving": "Holds 1 serving of:",
+  "farmersdelight.tooltip.cooking_pot.many_servings": "Holds %s servings of:"
+}
