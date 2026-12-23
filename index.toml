@@ -10219,11 +10219,6 @@ hash = "b6a535a801939a78f255203f7b28319773becca20cc88348f8764f4078816300"
 metafile = true
 
 [[files]]
-file = "mods/createnuclear.pw.toml"
-hash = "65aabaa29d30b7bf5dfb2485f1ed918fe925c10662686d9047e1d3f654f28058"
-metafile = true
-
-[[files]]
 file = "mods/creator-sword.pw.toml"
 hash = "91d2ef5409318fba5d160d06a942e424c7ef5e078a57ef88260af9b1aeecab4f"
 metafile = true
